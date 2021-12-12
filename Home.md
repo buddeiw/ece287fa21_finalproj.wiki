@@ -84,8 +84,9 @@ For testing of the PID controller, a simulation setup was created to achieve a r
 The photos and video below detail the testing setup as well as user control to achieve a reliable command velocity of 1000 RPM.
 
 
+#### Video Demonstration: ####
 
-![](https://user-images.githubusercontent.com/93879119/145693824-d18976c0-1e2d-45f2-bdc5-31822ed9e52f.mp4)
+[![Video Demonstration](http://img.youtube.com/vi/03Ul27F7TQg/0.jpg)](http://www.youtube.com/watch?v=03Ul27F7TQg "Video Demonstration")
 
 
 Additional images can be obtained at: [budde.me/proj/imgs](https://budde.me/proj/imgs)
